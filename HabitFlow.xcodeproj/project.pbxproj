@@ -6,14 +6,106 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		373564192EFD213300087F23 /* HabitTreeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 373564182EFD205800087F23 /* HabitTreeView.swift */; };
+		3735641A2EFD213C00087F23 /* HabitStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 373564152EFD202200087F23 /* HabitStore.swift */; };
+		3735641B2EFD214C00087F23 /* HabitNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 373564142EFD201400087F23 /* HabitNode.swift */; };
+		3735641C2EFD215500087F23 /* CloudKitSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 373564162EFD203D00087F23 /* CloudKitSync.swift */; };
+		3735641D2EFD215A00087F23 /* StreakEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 373564172EFD204F00087F23 /* StreakEngine.swift */; };
+		3735641F2EFD230900087F23 /* HabitMerger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3735641E2EFD230100087F23 /* HabitMerger.swift */; };
+		373564212EFD3AC500087F23 /* HabitDragPayload.swift in Sources */ = {isa = PBXBuildFile; fileRef = 373564202EFD3AC200087F23 /* HabitDragPayload.swift */; };
+		373564232EFD3B4A00087F23 /* HabitTreeNodeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 373564222EFD3B3C00087F23 /* HabitTreeNodeView.swift */; };
+		373564252EFD3BB700087F23 /* HabitTreeEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 373564242EFD3BAE00087F23 /* HabitTreeEditorView.swift */; };
+		373564282EFD3CE500087F23 /* AddEditHabitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 373564272EFD3CD700087F23 /* AddEditHabitView.swift */; };
+		3735642A2EFD3FCE00087F23 /* TreeUIState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 373564292EFD3FC100087F23 /* TreeUIState.swift */; };
+		37BD398A2EFD578100A7329C /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 37BD39892EFD578100A7329C /* WidgetKit.framework */; };
+		37BD398C2EFD578100A7329C /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 37BD398B2EFD578100A7329C /* SwiftUI.framework */; };
+		37BD399B2EFD578200A7329C /* HabitFlowWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 37BD39872EFD578100A7329C /* HabitFlowWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		37BD39AB2EFD591E00A7329C /* HabitNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 373564142EFD201400087F23 /* HabitNode.swift */; };
+		37BD39AD2EFD5A0F00A7329C /* HabitIntentStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37BD39AC2EFD5A0C00A7329C /* HabitIntentStore.swift */; };
+		37BD39AE2EFD5A0F00A7329C /* HabitIntentStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37BD39AC2EFD5A0C00A7329C /* HabitIntentStore.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		37BD39992EFD578200A7329C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 373563F22EFD1F0700087F23 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 37BD39862EFD578100A7329C;
+			remoteInfo = HabitFlowWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		37BD399C2EFD578200A7329C /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				37BD399B2EFD578200A7329C /* HabitFlowWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		373563FA2EFD1F0700087F23 /* HabitFlow.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HabitFlow.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		373564142EFD201400087F23 /* HabitNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitNode.swift; sourceTree = "<group>"; };
+		373564152EFD202200087F23 /* HabitStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitStore.swift; sourceTree = "<group>"; };
+		373564162EFD203D00087F23 /* CloudKitSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudKitSync.swift; sourceTree = "<group>"; };
+		373564172EFD204F00087F23 /* StreakEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreakEngine.swift; sourceTree = "<group>"; };
+		373564182EFD205800087F23 /* HabitTreeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitTreeView.swift; sourceTree = "<group>"; };
+		3735641E2EFD230100087F23 /* HabitMerger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitMerger.swift; sourceTree = "<group>"; };
+		373564202EFD3AC200087F23 /* HabitDragPayload.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitDragPayload.swift; sourceTree = "<group>"; };
+		373564222EFD3B3C00087F23 /* HabitTreeNodeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitTreeNodeView.swift; sourceTree = "<group>"; };
+		373564242EFD3BAE00087F23 /* HabitTreeEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitTreeEditorView.swift; sourceTree = "<group>"; };
+		373564272EFD3CD700087F23 /* AddEditHabitView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddEditHabitView.swift; sourceTree = "<group>"; };
+		373564292EFD3FC100087F23 /* TreeUIState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TreeUIState.swift; sourceTree = "<group>"; };
+		3735642B2EFD43F600087F23 /* WidgetTreeFlattener.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetTreeFlattener.swift; sourceTree = "<group>"; };
+		3735642C2EFD445800087F23 /* ToggleHabitIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToggleHabitIntent.swift; sourceTree = "<group>"; };
+		3735642D2EFD458100087F23 /* HabitWidgetProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitWidgetProvider.swift; sourceTree = "<group>"; };
+		3735642E2EFD459600087F23 /* HabitWidgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitWidgetView.swift; sourceTree = "<group>"; };
+		3735642F2EFD45CD00087F23 /* HabitWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitWidget.swift; sourceTree = "<group>"; };
+		37BD39872EFD578100A7329C /* HabitFlowWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = HabitFlowWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		37BD39892EFD578100A7329C /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		37BD398B2EFD578100A7329C /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		37BD39AC2EFD5A0C00A7329C /* HabitIntentStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitIntentStore.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		37BD399F2EFD578200A7329C /* Exceptions for "HabitFlowWidget" folder in "HabitFlowWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 37BD39862EFD578100A7329C /* HabitFlowWidgetExtension */;
+		};
+		37BD39B02EFD6AEC00A7329C /* Exceptions for "HabitFlow" folder in "HabitFlow" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 373563F92EFD1F0700087F23 /* HabitFlow */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		373563FC2EFD1F0700087F23 /* HabitFlow */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				37BD39B02EFD6AEC00A7329C /* Exceptions for "HabitFlow" folder in "HabitFlow" target */,
+			);
 			path = HabitFlow;
+			sourceTree = "<group>";
+		};
+		37BD398D2EFD578100A7329C /* HabitFlowWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				37BD399F2EFD578200A7329C /* Exceptions for "HabitFlowWidget" folder in "HabitFlowWidgetExtension" target */,
+			);
+			path = HabitFlowWidget;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -26,13 +118,32 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		37BD39842EFD578100A7329C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				37BD398C2EFD578100A7329C /* SwiftUI.framework in Frameworks */,
+				37BD398A2EFD578100A7329C /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		373563F12EFD1F0700087F23 = {
 			isa = PBXGroup;
 			children = (
+				373564262EFD3CC900087F23 /* App */,
+				3735640E2EFD1FA400087F23 /* Watch */,
+				3735640D2EFD1F9D00087F23 /* Widgets */,
+				3735640C2EFD1F9300087F23 /* TreeEditor */,
+				3735640B2EFD1F8600087F23 /* Streaks */,
+				3735640A2EFD1F7F00087F23 /* Sync */,
+				373564092EFD1F7000087F23 /* Stores */,
+				373564082EFD1F5000087F23 /* Models */,
 				373563FC2EFD1F0700087F23 /* HabitFlow */,
+				37BD398D2EFD578100A7329C /* HabitFlowWidget */,
+				37BD39882EFD578100A7329C /* Frameworks */,
 				373563FB2EFD1F0700087F23 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,8 +152,91 @@
 			isa = PBXGroup;
 			children = (
 				373563FA2EFD1F0700087F23 /* HabitFlow.app */,
+				37BD39872EFD578100A7329C /* HabitFlowWidgetExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		373564082EFD1F5000087F23 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				37BD39AC2EFD5A0C00A7329C /* HabitIntentStore.swift */,
+				373564142EFD201400087F23 /* HabitNode.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		373564092EFD1F7000087F23 /* Stores */ = {
+			isa = PBXGroup;
+			children = (
+				373564152EFD202200087F23 /* HabitStore.swift */,
+			);
+			path = Stores;
+			sourceTree = "<group>";
+		};
+		3735640A2EFD1F7F00087F23 /* Sync */ = {
+			isa = PBXGroup;
+			children = (
+				3735641E2EFD230100087F23 /* HabitMerger.swift */,
+				373564162EFD203D00087F23 /* CloudKitSync.swift */,
+			);
+			path = Sync;
+			sourceTree = "<group>";
+		};
+		3735640B2EFD1F8600087F23 /* Streaks */ = {
+			isa = PBXGroup;
+			children = (
+				373564172EFD204F00087F23 /* StreakEngine.swift */,
+			);
+			path = Streaks;
+			sourceTree = "<group>";
+		};
+		3735640C2EFD1F9300087F23 /* TreeEditor */ = {
+			isa = PBXGroup;
+			children = (
+				373564292EFD3FC100087F23 /* TreeUIState.swift */,
+				373564242EFD3BAE00087F23 /* HabitTreeEditorView.swift */,
+				373564222EFD3B3C00087F23 /* HabitTreeNodeView.swift */,
+				373564202EFD3AC200087F23 /* HabitDragPayload.swift */,
+				373564182EFD205800087F23 /* HabitTreeView.swift */,
+			);
+			path = TreeEditor;
+			sourceTree = "<group>";
+		};
+		3735640D2EFD1F9D00087F23 /* Widgets */ = {
+			isa = PBXGroup;
+			children = (
+				3735642F2EFD45CD00087F23 /* HabitWidget.swift */,
+				3735642E2EFD459600087F23 /* HabitWidgetView.swift */,
+				3735642D2EFD458100087F23 /* HabitWidgetProvider.swift */,
+				3735642C2EFD445800087F23 /* ToggleHabitIntent.swift */,
+				3735642B2EFD43F600087F23 /* WidgetTreeFlattener.swift */,
+			);
+			path = Widgets;
+			sourceTree = "<group>";
+		};
+		3735640E2EFD1FA400087F23 /* Watch */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Watch;
+			sourceTree = "<group>";
+		};
+		373564262EFD3CC900087F23 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				373564272EFD3CD700087F23 /* AddEditHabitView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		37BD39882EFD578100A7329C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				37BD39892EFD578100A7329C /* WidgetKit.framework */,
+				37BD398B2EFD578100A7329C /* SwiftUI.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -55,10 +249,12 @@
 				373563F62EFD1F0700087F23 /* Sources */,
 				373563F72EFD1F0700087F23 /* Frameworks */,
 				373563F82EFD1F0700087F23 /* Resources */,
+				37BD399C2EFD578200A7329C /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				37BD399A2EFD578200A7329C /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				373563FC2EFD1F0700087F23 /* HabitFlow */,
@@ -69,6 +265,28 @@
 			productName = HabitFlow;
 			productReference = 373563FA2EFD1F0700087F23 /* HabitFlow.app */;
 			productType = "com.apple.product-type.application";
+		};
+		37BD39862EFD578100A7329C /* HabitFlowWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 37BD39A02EFD578200A7329C /* Build configuration list for PBXNativeTarget "HabitFlowWidgetExtension" */;
+			buildPhases = (
+				37BD39832EFD578100A7329C /* Sources */,
+				37BD39842EFD578100A7329C /* Frameworks */,
+				37BD39852EFD578100A7329C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				37BD398D2EFD578100A7329C /* HabitFlowWidget */,
+			);
+			name = HabitFlowWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = HabitFlowWidgetExtension;
+			productReference = 37BD39872EFD578100A7329C /* HabitFlowWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -82,6 +300,11 @@
 				TargetAttributes = {
 					373563F92EFD1F0700087F23 = {
 						CreatedOnToolsVersion = 26.2;
+						LastSwiftMigration = 2620;
+					};
+					37BD39862EFD578100A7329C = {
+						CreatedOnToolsVersion = 26.2;
+						LastSwiftMigration = 2620;
 					};
 				};
 			};
@@ -100,12 +323,20 @@
 			projectRoot = "";
 			targets = (
 				373563F92EFD1F0700087F23 /* HabitFlow */,
+				37BD39862EFD578100A7329C /* HabitFlowWidgetExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		373563F82EFD1F0700087F23 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		37BD39852EFD578100A7329C /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -119,10 +350,39 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3735641B2EFD214C00087F23 /* HabitNode.swift in Sources */,
+				37BD39AE2EFD5A0F00A7329C /* HabitIntentStore.swift in Sources */,
+				3735641D2EFD215A00087F23 /* StreakEngine.swift in Sources */,
+				3735641A2EFD213C00087F23 /* HabitStore.swift in Sources */,
+				3735642A2EFD3FCE00087F23 /* TreeUIState.swift in Sources */,
+				373564252EFD3BB700087F23 /* HabitTreeEditorView.swift in Sources */,
+				373564192EFD213300087F23 /* HabitTreeView.swift in Sources */,
+				373564282EFD3CE500087F23 /* AddEditHabitView.swift in Sources */,
+				3735641F2EFD230900087F23 /* HabitMerger.swift in Sources */,
+				3735641C2EFD215500087F23 /* CloudKitSync.swift in Sources */,
+				373564212EFD3AC500087F23 /* HabitDragPayload.swift in Sources */,
+				373564232EFD3B4A00087F23 /* HabitTreeNodeView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		37BD39832EFD578100A7329C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				37BD39AB2EFD591E00A7329C /* HabitNode.swift in Sources */,
+				37BD39AD2EFD5A0F00A7329C /* HabitIntentStore.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		37BD399A2EFD578200A7329C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 37BD39862EFD578100A7329C /* HabitFlowWidgetExtension */;
+			targetProxy = 37BD39992EFD578200A7329C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		373564032EFD1F0800087F23 /* Debug */ = {
@@ -246,14 +506,24 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				AUTOMATION_APPLE_EVENTS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 99XTLXFMVN;
 				ENABLE_APP_SANDBOX = YES;
-				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PHOTO_LIBRARY = NO;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HabitFlow/Info.plist;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -271,13 +541,22 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.yourname.HabitFlow;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				REGISTER_APP_GROUPS = YES;
+				RUNTIME_EXCEPTION_ALLOW_DYLD_ENVIRONMENT_VARIABLES = NO;
+				RUNTIME_EXCEPTION_ALLOW_JIT = NO;
+				RUNTIME_EXCEPTION_ALLOW_UNSIGNED_EXECUTABLE_MEMORY = NO;
+				RUNTIME_EXCEPTION_DEBUGGING_TOOL = NO;
+				RUNTIME_EXCEPTION_DISABLE_EXECUTABLE_PAGE_PROTECTION = NO;
+				RUNTIME_EXCEPTION_DISABLE_LIBRARY_VALIDATION = NO;
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "HabitFlow/HabitFlow-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2,7";
@@ -290,14 +569,24 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				AUTOMATION_APPLE_EVENTS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 99XTLXFMVN;
 				ENABLE_APP_SANDBOX = YES;
-				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PHOTO_LIBRARY = NO;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HabitFlow/Info.plist;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -315,17 +604,96 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.yourname.HabitFlow;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				REGISTER_APP_GROUPS = YES;
+				RUNTIME_EXCEPTION_ALLOW_DYLD_ENVIRONMENT_VARIABLES = NO;
+				RUNTIME_EXCEPTION_ALLOW_JIT = NO;
+				RUNTIME_EXCEPTION_ALLOW_UNSIGNED_EXECUTABLE_MEMORY = NO;
+				RUNTIME_EXCEPTION_DEBUGGING_TOOL = NO;
+				RUNTIME_EXCEPTION_DISABLE_EXECUTABLE_PAGE_PROTECTION = NO;
+				RUNTIME_EXCEPTION_DISABLE_LIBRARY_VALIDATION = NO;
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "HabitFlow/HabitFlow-Bridging-Header.h";
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2,7";
 				XROS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Release;
+		};
+		37BD399D2EFD578200A7329C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 99XTLXFMVN;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HabitFlowWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = HabitFlowWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourname.HabitFlow.HabitFlowWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		37BD399E2EFD578200A7329C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 99XTLXFMVN;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HabitFlowWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = HabitFlowWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourname.HabitFlow.HabitFlowWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
 			};
 			name = Release;
 		};
@@ -346,6 +714,15 @@
 			buildConfigurations = (
 				373564062EFD1F0800087F23 /* Debug */,
 				373564072EFD1F0800087F23 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		37BD39A02EFD578200A7329C /* Build configuration list for PBXNativeTarget "HabitFlowWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				37BD399D2EFD578200A7329C /* Debug */,
+				37BD399E2EFD578200A7329C /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
